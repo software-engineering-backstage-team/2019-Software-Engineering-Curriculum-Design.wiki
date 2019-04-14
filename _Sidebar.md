@@ -8,4 +8,3 @@
   * [项目主页](https://github.com/software-engineering-backstage-team/2019-Software-Engineering-Curriculum-Design)
   * [需求分析](https://github.com/se-curriculum-design-group/2019-Software-Engineering-Curriculum-Design/wiki/%E5%90%8E%E5%8F%B0%E7%AE%A1%E7%90%86%E5%AD%90%E7%B3%BB%E7%BB%9F)
   * [原型设计](#)
-  * [会议记录](https://github.com/software-engineering-backstage-team/2019-Software-Engineering-Curriculum-Design/wiki)
